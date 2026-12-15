@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-15",
+  "simulated": true,
+  "source": "https://foldcheck.com/",
+  "devices": {
+    "iphone-duo": {
+      "id": "iphone-duo",
+      "name": "Apple iPhone Duo",
+      "vendor": "Apple",
+      "os": "iOS",
+      "formFactor": "book",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 466, "height": 678, "foldAxis": null, "creases": [] },
+        "inner": { "width": 890, "height": 626, "foldAxis": "vertical", "creases": [0.5] },
+        "split": { "width": 442, "height": 626, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 626, "height": 890, "foldAxis": "horizontal", "creases": [0.5] }
+      }
+    },
+    "z-trifold": {
+      "id": "z-trifold",
+      "name": "Samsung Galaxy Z TriFold",
+      "vendor": "Samsung",
+      "os": "Android",
+      "formFactor": "trifold-inward",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 412, "height": 960, "foldAxis": null, "creases": [] },
+        "inner": { "width": 1080, "height": 792, "foldAxis": "vertical", "creases": [0.333, 0.667] },
+        "split": { "width": 537, "height": 792, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 792, "height": 1080, "foldAxis": "horizontal", "creases": [0.333, 0.667] }
+      }
+    },
+    "z-fold-8": {
+      "id": "z-fold-8",
+      "name": "Samsung Galaxy Z Fold 8",
+      "vendor": "Samsung",
+      "os": "Android",
+      "formFactor": "book-wide",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 436, "height": 689, "foldAxis": null, "creases": [] },
+        "inner": { "width": 924, "height": 698, "foldAxis": "vertical", "creases": [0.5] },
+        "split": { "width": 459, "height": 698, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 698, "height": 924, "foldAxis": "horizontal", "creases": [0.5] }
+      }
+    },
+    "z-fold-7": {
+      "id": "z-fold-7",
+      "name": "Samsung Galaxy Z Fold 7",
+      "vendor": "Samsung",
+      "os": "Android",
+      "formFactor": "book",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 412, "height": 960, "foldAxis": null, "creases": [] },
+        "inner": { "width": 750, "height": 832, "foldAxis": "vertical", "creases": [0.5] },
+        "split": { "width": 372, "height": 832, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 832, "height": 750, "foldAxis": "horizontal", "creases": [0.5] }
+      }
+    },
+    "z-fold-6": {
+      "id": "z-fold-6",
+      "name": "Samsung Galaxy Z Fold 6",
+      "vendor": "Samsung",
+      "os": "Android",
+      "formFactor": "book-narrow",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 344, "height": 882, "foldAxis": null, "creases": [] },
+        "inner": { "width": 690, "height": 829, "foldAxis": "vertical", "creases": [0.5] },
+        "split": { "width": 342, "height": 829, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 829, "height": 690, "foldAxis": "horizontal", "creases": [0.5] }
+      }
+    },
+    "z-flip-7": {
+      "id": "z-flip-7",
+      "name": "Samsung Galaxy Z Flip 7",
+      "vendor": "Samsung",
+      "os": "Android",
+      "formFactor": "clamshell",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 361, "height": 300, "foldAxis": null, "creases": [] },
+        "inner": { "width": 411, "height": 960, "foldAxis": "horizontal", "creases": [0.5] },
+        "split": { "width": 411, "height": 474, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 960, "height": 411, "foldAxis": "vertical", "creases": [0.5] }
+      }
+    },
+    "mate-x8": {
+      "id": "mate-x8",
+      "name": "Huawei Mate X8",
+      "vendor": "Huawei",
+      "os": "HarmonyOS",
+      "formFactor": "book",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 412, "height": 889, "foldAxis": null, "creases": [] },
+        "inner": { "width": 851, "height": 881, "foldAxis": "vertical", "creases": [0.5] },
+        "split": { "width": 423, "height": 881, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 881, "height": 851, "foldAxis": "horizontal", "creases": [0.5] }
+      }
+    },
+    "mate-x7": {
+      "id": "mate-x7",
+      "name": "Huawei Mate X7",
+      "vendor": "Huawei",
+      "os": "HarmonyOS",
+      "formFactor": "book",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 393, "height": 889, "foldAxis": null, "creases": [] },
+        "inner": { "width": 804, "height": 879, "foldAxis": "vertical", "creases": [0.5] },
+        "split": { "width": 399, "height": 879, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 879, "height": 804, "foldAxis": "horizontal", "creases": [0.5] }
+      }
+    },
+    "mate-xt": {
+      "id": "mate-xt",
+      "name": "Huawei Mate XT",
+      "vendor": "Huawei",
+      "os": "HarmonyOS",
+      "formFactor": "trifold-outward",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 360, "height": 797, "foldAxis": null, "creases": [] },
+        "inner": { "width": 1137, "height": 797, "foldAxis": "vertical", "creases": [0.333, 0.667] },
+        "split": { "width": 565, "height": 797, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 797, "height": 1137, "foldAxis": "horizontal", "creases": [0.333, 0.667] }
+      }
+    },
+    "pura-x": {
+      "id": "pura-x",
+      "name": "Huawei Pura X",
+      "vendor": "Huawei",
+      "os": "HarmonyOS",
+      "formFactor": "wide-clamshell",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 356, "height": 356, "foldAxis": null, "creases": [] },
+        "inner": { "width": 480, "height": 771, "foldAxis": "horizontal", "creases": [0.5] },
+        "split": { "width": 480, "height": 382, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 771, "height": 480, "foldAxis": "vertical", "creases": [0.5] }
+      }
+    },
+    "pixel-9-pro-fold": {
+      "id": "pixel-9-pro-fold",
+      "name": "Google Pixel 9 Pro Fold",
+      "vendor": "Google",
+      "os": "Android",
+      "formFactor": "book",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 412, "height": 923, "foldAxis": null, "creases": [] },
+        "inner": { "width": 824, "height": 854, "foldAxis": "vertical", "creases": [0.5] },
+        "split": { "width": 409, "height": 854, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 854, "height": 824, "foldAxis": "horizontal", "creases": [0.5] }
+      }
+    },
+    "oneplus-open": {
+      "id": "oneplus-open",
+      "name": "OnePlus Open",
+      "vendor": "OnePlus",
+      "os": "Android",
+      "formFactor": "book",
+      "dpr": 3,
+      "states": {
+        "cover": { "width": 403, "height": 899, "foldAxis": null, "creases": [] },
+        "inner": { "width": 818, "height": 882, "foldAxis": "vertical", "creases": [0.5] },
+        "split": { "width": 406, "height": 882, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 882, "height": 818, "foldAxis": "horizontal", "creases": [0.5] }
+      }
+    },
+    "surface-duo-2": {
+      "id": "surface-duo-2",
+      "name": "Microsoft Surface Duo 2",
+      "vendor": "Microsoft",
+      "os": "Android",
+      "formFactor": "dual-screen-gap",
+      "dpr": 3,
+      "physicalGapPx": 32,
+      "states": {
+        "cover": { "width": 448, "height": 630, "foldAxis": null, "creases": [] },
+        "inner": { "width": 928, "height": 630, "foldAxis": "vertical", "creases": [0.5] },
+        "split": { "width": 448, "height": 630, "foldAxis": null, "creases": [] },
+        "landscape": { "width": 630, "height": 928, "foldAxis": "horizontal", "creases": [0.5] }
+      }
+    }
+  }
+}

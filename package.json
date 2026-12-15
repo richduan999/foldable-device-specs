@@ -1,0 +1,37 @@
+{
+  "name": "foldable-device-specs",
+  "version": "1.0.0",
+  "description": "Standardized JSON & TypeScript viewport specs for 13 foldable phones (52 postures) with Playwright device presets.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    },
+    "./devices.json": "./devices.json"
+  },
+  "files": [
+    "devices.json",
+    "index.mjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node ./test/verify.mjs"
+  },
+  "keywords": [
+    "foldable",
+    "viewport",
+    "iphone-duo",
+    "galaxy-z-fold",
+    "mate-xt",
+    "playwright",
+    "cypress",
+    "responsive"
+  ],
+  "homepage": "https://foldcheck.com/",
+  "license": "MIT"
+}
