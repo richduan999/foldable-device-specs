@@ -31,15 +31,15 @@ export default defineConfig({
 ```js
 import { DEVICES } from 'foldable-device-specs';
 
-console.log(DEVICES['iphone-duo'].states.inner);
-// { width: 890, height: 626, foldAxis: 'vertical', creases: [0.5] }
+console.log(DEVICES['z-fold-8'].states.inner);
+// { width: 924, height: 698, foldAxis: 'vertical', creases: [0.5] }
 ```
 
 ## Note on Values
 
 All CSS viewport dimensions are calculated from published hardware pixel specs and DPR (`simulated: true`). They are intended for responsive development and automated browser testing, not as a substitute for final QA on physical hardware.
 
-Want to inspect live URLs interactively in a 3D hinge simulator? Visit **[foldcheck.com](https://foldcheck.com/)**.
+Want to inspect live URLs interactively in a browser simulator? Try the **[Samsung Galaxy Z Fold 8 simulator](https://foldcheck.com/galaxy-z-fold-8-simulator)**, the **[Samsung Galaxy Z TriFold simulator](https://foldcheck.com/galaxy-z-trifold-simulator)**, or compare all 13 profiles at **[FoldCheck](https://foldcheck.com/)**.
 
 ## License
 
