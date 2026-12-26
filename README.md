@@ -7,7 +7,7 @@ Maintained by **[FoldCheck](https://foldcheck.com/)**.
 ## Install
 
 ```bash
-npm install -D foldable-device-specs
+npm install -D github:richduan999/foldable-device-specs
 ```
 
 ## Usage with Playwright
@@ -39,7 +39,7 @@ console.log(DEVICES['z-fold-8'].states.inner);
 
 All CSS viewport dimensions are calculated from published hardware pixel specs and DPR (`simulated: true`). They are intended for responsive development and automated browser testing, not as a substitute for final QA on physical hardware.
 
-Want to inspect live URLs interactively in a browser simulator? Try the **[Samsung Galaxy Z Fold 8 simulator](https://foldcheck.com/galaxy-z-fold-8-simulator)**, the **[Samsung Galaxy Z TriFold simulator](https://foldcheck.com/galaxy-z-trifold-simulator)**, or compare all 13 profiles at **[FoldCheck](https://foldcheck.com/)**.
+Want to inspect live URLs interactively in a browser simulator? Try the **[Samsung Galaxy Z Fold 8 simulator](https://foldcheck.com/galaxy-z-fold-8-simulator)**, the **[Samsung Galaxy Z TriFold simulator](https://foldcheck.com/galaxy-z-trifold-simulator)**, the **[12-point foldable QA checklist](https://foldcheck.com/iphone-duo-website-checklist)**, or compare all 13 profiles at **[FoldCheck](https://foldcheck.com/)**.
 
 ## License
 
