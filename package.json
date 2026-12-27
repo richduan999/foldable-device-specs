@@ -33,5 +33,13 @@
     "responsive"
   ],
   "homepage": "https://foldcheck.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/richduan999/foldable-device-specs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/richduan999/foldable-device-specs/issues"
+  },
+  "author": "Steve Duan <hello@foldcheck.com>",
   "license": "MIT"
 }
